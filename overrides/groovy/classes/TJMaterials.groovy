@@ -98,6 +98,7 @@ class TJMaterials {
     public static Material Mendelevium263Hexafluoride
     public static Material Mendelevium259Hexafluoride
     public static Material Mendelevium261Hexafluoride
+    public static Material SiliconCrystalDust
 
     static void init() {
         PahoehoeLava = Material.builder(10000, resource(getPackId(), 'pahoehoe_lava'))
@@ -539,6 +540,11 @@ class TJMaterials {
                 .iconSet(MaterialIconSet.ROUGH)
                 .fluid()
                 .color(0x1D4ACF)
+                .build()
+        SiliconCrystalDust = Material.builder(10084, resource(getPackId(), 'silicon_crystal_dust'))
+                .iconSet(MaterialIconSet.METALLIC)
+                .dust()
+                .color(0x55556E)
                 .build()
     }
 

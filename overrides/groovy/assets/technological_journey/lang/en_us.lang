@@ -7,6 +7,10 @@ item.technological_journey.refinedchaosshard.name=Refined Chaos Shard
 item.technological_journey.steammotor.name=Steam Motor
 item.technological_journey.steampiston.name=Steam Piston
 item.technological_journey.hotiron.name=Hot Iron Ingot
+item.technological_journey.crude_boule.name=Crude Silicon Boule
+item.technological_journey.crude_wafer.name=Crude Silicon Wafer
+item.technological_journey.crude_wafer_central_processing_unit.name=Crude Silicon CPU
+item.technological_journey.crude_plate_central_processing_unit.name=Crude Silicon Central Processing Unit
 
 tile.technological_journey.awakenedcasing.name=Awakened Draconium Casing
 tile.technological_journey.chaoticcasing.name=Refined Chaos Casing
@@ -128,3 +132,4 @@ technological_journey.material.mendelevium_hexafluoride=Mendelevium Hexafluoride
 technological_journey.material.mendelevium_261_hexafluoride=Mendelevium 261 Hexafluoride
 technological_journey.material.mendelevium_259_hexafluoride=Mendelevium 259 Hexafluoride
 technological_journey.material.mendelevium_263_hexafluoride=Mendelevium 263 Hexafluoride
+technological_journey.material.silicon_crystal_dust=Silicon Crystal Mixture
