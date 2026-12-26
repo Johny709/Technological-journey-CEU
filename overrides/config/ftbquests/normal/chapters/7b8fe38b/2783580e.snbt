@@ -1,0 +1,17 @@
+{
+	icon: "gregtech:mte 1 560",
+	x: 24.0d,
+	y: -5.0d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "4cddab58",
+		type: "item",
+		items: [{
+			item: "gregtech:mte 1 560"
+		}]
+	},
+	{
+		uid: "90793e22",
+		type: "checkmark"
+	}]
+}

@@ -1,0 +1,16 @@
+{
+	x: 22.5d,
+	y: -6.0d,
+	dependencies: [
+		"f8ee2cd8",
+		"676d9ede"
+	],
+	tasks: [{
+		uid: "7cb984c7",
+		type: "item",
+		items: [{
+			id: "technological_journey:crude_wafer",
+			tag: {}
+		}]
+	}]
+}

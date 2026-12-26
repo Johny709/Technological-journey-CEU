@@ -1,0 +1,16 @@
+{
+	x: 22.5d,
+	y: -5.0d,
+	dependencies: [
+		"2783580e",
+		"8601b93e"
+	],
+	tasks: [{
+		uid: "927a04c5",
+		type: "item",
+		items: [{
+			id: "technological_journey:crude_wafer_central_processing_unit",
+			tag: {}
+		}]
+	}]
+}

@@ -1,11 +1,13 @@
 package postInit.lines
 
 import classes.TJMaterials
+import com.fulltrix.gcyl.item.GCYLCoreItems
 import gregtech.api.recipes.RecipeMaps
 import gregtech.api.unification.OreDictUnifier
 import gregtech.api.unification.material.MarkerMaterials
 import gregtech.api.unification.material.Materials
 import gregtech.api.unification.ore.OrePrefix
+import gregtech.common.items.MetaItems
 import net.minecraft.item.ItemStack
 import net.minecraftforge.event.ForgeEventFactory
 
@@ -100,4 +102,96 @@ RecipeMaps.CUTTER_RECIPES.recipeBuilder()
         .fluidInputs(Materials.Lubricant.getFluid(1))
         .outputs(item('technological_journey:crude_plate_central_processing_unit') * 6)
         .EUt(17).duration(100)
+        .buildAndRegister()
+
+// integrated logic circuit
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('component.resistor') * 8, metaitem('component.capacitor') * 8, metaitem('circuit_board.good'),
+                                                   metaitem('wireFineCopper') * 4], [fluid('soldering_alloy') * 72])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('component.resistor') * 8, metaitem('component.capacitor') * 8, metaitem('circuit_board.good'),
+                                                   metaitem('wireFineCopper') * 4], [fluid('tin') * 144])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('gcyl:component.smd.resistor.refined') * 4, metaitem('gcyl:component.smd.capacitor.refined') * 4,
+                                                   metaitem('circuit_board.good'), metaitem('wireFineCopper') * 4], [fluid('soldering_alloy') * 72])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('gcyl:component.smd.resistor.refined') * 4, metaitem('gcyl:component.smd.capacitor.refined') * 4,
+                                                   metaitem('circuit_board.good'), metaitem('wireFineCopper') * 4], [fluid('tin') * 144])
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.RESISTOR, 8)
+        .input(MetaItems.CAPACITOR, 8)
+        .input(MetaItems.GOOD_CIRCUIT_BOARD)
+        .input(OrePrefix.wireFine, Materials.Copper, 4)
+        .input(MetaItems.CENTRAL_PROCESSING_UNIT)
+        .output(MetaItems.INTEGRATED_CIRCUIT_LV, 4)
+        .EUt(16).duration(100)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(GCYLCoreItems.SMD_RESISTOR_REFINED, 4)
+        .input(GCYLCoreItems.SMD_CAPACITOR_REFINED, 4)
+        .input(MetaItems.GOOD_CIRCUIT_BOARD)
+        .input(OrePrefix.wireFine, Materials.Copper, 4)
+        .input(MetaItems.CENTRAL_PROCESSING_UNIT)
+        .output(MetaItems.INTEGRATED_CIRCUIT_LV, 4)
+        .EUt(16).duration(100)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.RESISTOR, 8)
+        .input(MetaItems.CAPACITOR, 8)
+        .input(MetaItems.GOOD_CIRCUIT_BOARD)
+        .input(OrePrefix.wireFine, Materials.Copper, 4)
+        .inputs(item('technological_journey:crude_plate_central_processing_unit') * 2)
+        .output(MetaItems.INTEGRATED_CIRCUIT_LV, 4)
+        .EUt(16).duration(100)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(GCYLCoreItems.SMD_RESISTOR_REFINED, 4)
+        .input(GCYLCoreItems.SMD_CAPACITOR_REFINED, 4)
+        .input(MetaItems.GOOD_CIRCUIT_BOARD)
+        .input(OrePrefix.wireFine, Materials.Copper, 4)
+        .inputs(item('technological_journey:crude_plate_central_processing_unit') * 2)
+        .output(MetaItems.INTEGRATED_CIRCUIT_LV, 4)
+        .EUt(16).duration(100)
+        .buildAndRegister()
+
+// good integrated circuit
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('circuit.basic_integrated') * 3, metaitem('component.transistor') * 2,
+                                                   metaitem('component.resistor') * 8, metaitem('plateElectrum')], [fluid('soldering_alloy') * 72])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('circuit.basic_integrated') * 3, metaitem('component.transistor') * 2,
+                                                   metaitem('component.resistor') * 8, metaitem('plateElectrum')], [fluid('tin') * 144])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('circuit.basic_integrated') * 3, metaitem('gcyl:component.smd.transistor.refined'),
+                                                   metaitem('gcyl:component.smd.resistor.refined') * 4, metaitem('plateElectrum')], [fluid('soldering_alloy') * 72])
+mods.gregtech.circuit_assembler.removeByInput(16, [metaitem('circuit.basic_integrated') * 3, metaitem('gcyl:component.smd.transistor.refined'),
+                                                   metaitem('gcyl:component.smd.resistor.refined') * 4, metaitem('plateElectrum')], [fluid('tin') * 144])
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.INTEGRATED_CIRCUIT_LV, 3)
+        .input(MetaItems.TRANSISTOR, 2)
+        .input(MetaItems.RESISTOR, 8)
+        .input(OrePrefix.plate, Materials.Electrum)
+        .input(MetaItems.CENTRAL_PROCESSING_UNIT, 2)
+        .output(MetaItems.INTEGRATED_CIRCUIT_MV)
+        .EUt(16).duration(200)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.INTEGRATED_CIRCUIT_LV, 3)
+        .input(GCYLCoreItems.SMD_TRANSISTOR_REFINED)
+        .input(GCYLCoreItems.SMD_RESISTOR_REFINED, 4)
+        .input(OrePrefix.plate, Materials.Electrum)
+        .input(MetaItems.CENTRAL_PROCESSING_UNIT, 2)
+        .output(MetaItems.INTEGRATED_CIRCUIT_MV)
+        .EUt(16).duration(200)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.INTEGRATED_CIRCUIT_LV, 3)
+        .input(MetaItems.TRANSISTOR, 2)
+        .input(MetaItems.RESISTOR, 8)
+        .input(OrePrefix.plate, Materials.Electrum)
+        .inputs(item('technological_journey:crude_plate_central_processing_unit') * 3)
+        .output(MetaItems.INTEGRATED_CIRCUIT_MV)
+        .EUt(16).duration(200)
+        .buildAndRegister()
+RecipeMaps.CIRCUIT_ASSEMBLER_RECIPES.recipeBuilder()
+        .input(MetaItems.INTEGRATED_CIRCUIT_LV, 3)
+        .input(GCYLCoreItems.SMD_TRANSISTOR_REFINED)
+        .input(GCYLCoreItems.SMD_RESISTOR_REFINED, 4)
+        .input(OrePrefix.plate, Materials.Electrum)
+        .inputs(item('technological_journey:crude_plate_central_processing_unit') * 3)
+        .output(MetaItems.INTEGRATED_CIRCUIT_MV)
+        .EUt(16).duration(200)
         .buildAndRegister()

@@ -1,0 +1,18 @@
+{
+	x: 22.5d,
+	y: -7.0d,
+	text: [
+		"I hope you didn't tear it down..."
+	],
+	dependencies: [
+		"9ea8fe47"
+	],
+	tasks: [{
+		uid: "86267a4c",
+		type: "item",
+		items: [{
+			id: "technological_journey:crude_boule",
+			tag: {}
+		}]
+	}]
+}

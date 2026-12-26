@@ -1,0 +1,18 @@
+{
+	x: 22.5d,
+	y: -4.0d,
+	text: [
+		"Crude CPUs can be used to create a cheaper alternative to LV circuits"
+	],
+	dependencies: [
+		"8adb0ca4"
+	],
+	tasks: [{
+		uid: "38605759",
+		type: "item",
+		items: [{
+			id: "technological_journey:crude_plate_central_processing_unit",
+			tag: {}
+		}]
+	}]
+}

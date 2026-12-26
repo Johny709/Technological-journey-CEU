@@ -1,0 +1,26 @@
+{
+	x: 24.0d,
+	y: -8.0d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "5e31b986",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust_tiny 1 339"
+		}]
+	},
+	{
+		uid: "2a63ea90",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust_tiny 1 214"
+		}]
+	},
+	{
+		uid: "1fbf71fa",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust_tiny 1 340"
+		}]
+	}]
+}

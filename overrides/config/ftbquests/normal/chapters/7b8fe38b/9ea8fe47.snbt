@@ -1,0 +1,22 @@
+{
+	x: 22.5d,
+	y: -8.0d,
+	dependencies: [
+		"34c53595",
+		"3d8b2f20"
+	],
+	tasks: [{
+		uid: "8ab62cfe",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust 1 10084"
+		}],
+		count: 32L
+	}],
+	rewards: [{
+		uid: "b1808a9a",
+		type: "item",
+		item: "gregtech:meta_dust 1 99",
+		count: 32
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	x: 21.0d,
+	y: -4.0d,
+	text: [
+		"Working with silicon and more advanced substrates has opened up a new type of circuit - this represents the primitive circuits modernized and miniaturized."
+	],
+	dependencies: [
+		"33e4bc05",
+		"b8792ef4",
+		"44f46a26"
+	],
+	tasks: [{
+		uid: "e54b0457",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_item_1 1 623"
+		}]
+	}],
+	rewards: [{
+		uid: "38f26ae6",
+		type: "item",
+		item: "gregtech:meta_item_1 1 623"
+	}]
+}

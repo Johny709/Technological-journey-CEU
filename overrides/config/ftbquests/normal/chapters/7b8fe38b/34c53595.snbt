@@ -1,0 +1,33 @@
+{
+	x: 21.0d,
+	y: -8.0d,
+	or_tasks: 1b,
+	tasks: [{
+		uid: "190849ad",
+		type: "item",
+		items: [{
+			item: "minecraft:sand"
+		}],
+		count: 8L
+	},
+	{
+		uid: "7a5fe660",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust 1 2000"
+		}]
+	},
+	{
+		uid: "3939c04c",
+		type: "item",
+		items: [{
+			item: "gregtech:meta_dust 1 2049"
+		}]
+	}],
+	rewards: [{
+		uid: "9225a242",
+		type: "item",
+		item: "gregtech:meta_dust 1 356",
+		count: 3
+	}]
+}
