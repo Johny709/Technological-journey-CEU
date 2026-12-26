@@ -1,4 +1,5 @@
 import gregtech.api.GTValues
+import gregtech.api.recipes.ModHandler
 import gregtech.api.recipes.RecipeMaps
 import gregtech.api.unification.OreDictUnifier
 import gregtech.api.unification.material.MarkerMaterials
@@ -21,6 +22,8 @@ crafting.shapedBuilder()
         .output(MetaTileEntities.QUANTUM_TANK[0].getStackForm())
         .replace()
         .register()
+ModHandler.addShapelessNBTClearingRecipe('lv.super_tank.clearing', MetaTileEntities.QUANTUM_TANK[0].getStackForm(),
+        MetaTileEntities.QUANTUM_TANK[0].getStackForm())
 // diode
 crafting.shapedBuilder()
         .row(' G ')
