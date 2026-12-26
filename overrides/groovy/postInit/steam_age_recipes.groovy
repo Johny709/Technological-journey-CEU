@@ -17,6 +17,7 @@ import gregtech.common.items.MetaItems
 import gregtech.common.items.ToolItems
 import gregtech.common.metatileentities.MetaTileEntities
 import net.minecraft.item.ItemStack
+import tja.items.TJAItems
 
 // use to damage GT tools in crafting
 def toolTransform = { ItemStack stack ->
@@ -816,6 +817,14 @@ crafting.shapedBuilder()
         .key('C', ore('blockCoal'))
         .output(item('danknull:dank_null_0'))
         .replace()
+        .register()
+// unbreakable axe
+crafting.shapedBuilder()
+        .row('EE')
+        .row('EH')
+        .key('E', OreDictUnifier.get(OrePrefix.gem, Materials.Emerald))
+        .key('H', item('minecraft:diamond_hoe'))
+        .output(new ItemStack(TJAItems.UNBREAKABLE_HOE))
         .register()
 // steam alloy smelter
 crafting.removeByOutput(MetaTileEntities.STEAM_ALLOY_SMELTER_BRONZE.getStackForm())
