@@ -826,6 +826,11 @@ crafting.shapedBuilder()
         .key('H', item('minecraft:diamond_hoe'))
         .output(new ItemStack(TJAItems.UNBREAKABLE_HOE))
         .register()
+// saw blade
+crafting.shapelessBuilder()
+        .input([item('architecturecraft:sawblade')])
+        .output(item('thermalfoundation:material', 657))
+        .register()
 // steam alloy smelter
 crafting.removeByOutput(MetaTileEntities.STEAM_ALLOY_SMELTER_BRONZE.getStackForm())
 // high pressure steam alloy smelter
